@@ -28,21 +28,21 @@ import {
 const navigation = [
   { label: "Home", href: "/news", icon: Home },
   {
-    label: "Gift Cards",
+    label: "Cards",
     icon: CreditCard,
     options: [
-      { label: "Option 1", href: "/gift-cards/option-1" },
-      { label: "Option 2", href: "/gift-cards/option-2" },
-      { label: "Option 3", href: "/gift-cards/option-3" },
+      { label: "Cards", href: "/gift-cards/option-1" },
+      { label: "BINs", href: "/gift-cards/option-2" },
+      { label: "My Cards", href: "/gift-cards/option-3" },
       { label: "Option 4", href: "/gift-cards/option-4" },
     ],
   },
   {
-    label: "Gift Cards 3.0",
+    label: "Socks",
     icon: Rocket,
     options: [
-      { label: "Option 1", href: "/gift-cards-3/option-1" },
-      { label: "Option 2", href: "/gift-cards-3/option-2" },
+      { label: "Socks", href: "/gift-cards-3/option-1" },
+      { label: "My Socks", href: "/gift-cards-3/option-2" },
     ],
   },
   { label: "Sellers Rating", href: "/sellers-rating", icon: Star },

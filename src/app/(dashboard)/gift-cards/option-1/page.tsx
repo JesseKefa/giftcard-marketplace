@@ -361,7 +361,7 @@ export default function BuyCardsPage() {
 
   const columns = [
     "Product ID",
-    "Gift Card",
+    "Card",
     "Type",
     "Value",
     "Price",
@@ -379,11 +379,11 @@ export default function BuyCardsPage() {
       {/* PAGE HEADING */}
       <section>
         <h1 className="text-2xl font-bold text-gray-900">
-          Buy Gift Cards
+          Buy Cards
         </h1>
 
         <p className="mt-1 text-sm text-gray-500">
-          Browse available gift cards and find the
+          Browse available cards and find the
           right offer.
         </p>
       </section>
@@ -521,7 +521,7 @@ export default function BuyCardsPage() {
 
           <div>
             <h2 className="font-semibold text-gray-900">
-              Available Gift Cards
+              Available Cards
             </h2>
 
             <p className="mt-1 text-xs text-gray-500">
