@@ -13,7 +13,7 @@ type Proxy = {
   city: string;
   ip: string;
   port: number;
-  speed: string;
+  speed: number;
   uptime: number;
   price: number;
   status: "Available" | "Reserved" | "Offline";
@@ -536,3 +536,4 @@ export default function ProxiesPage() {
     </main>
   );
 }
+
